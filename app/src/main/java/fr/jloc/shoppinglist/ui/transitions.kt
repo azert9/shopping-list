@@ -2,7 +2,6 @@ package fr.jloc.shoppinglist.ui
 
 import androidx.compose.animation.AnimatedContentTransitionScope
 import androidx.compose.animation.ContentTransform
-import androidx.compose.animation.ExperimentalAnimationApi
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
@@ -11,7 +10,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.navigation3.scene.Scene
 import androidx.navigationevent.NavigationEvent
 
-@OptIn(ExperimentalAnimationApi::class)
 fun <T : Any> makeTransitionSpec(): (AnimatedContentTransitionScope<Scene<T>>.() -> ContentTransform) =
     {
         ContentTransform(
@@ -26,7 +24,6 @@ fun <T : Any> makeTransitionSpec(): (AnimatedContentTransitionScope<Scene<T>>.()
         )
     }
 
-@OptIn(ExperimentalAnimationApi::class)
 fun <T : Any> makePopTransitionSpec(): (AnimatedContentTransitionScope<Scene<T>>.() -> ContentTransform) =
     {
         ContentTransform(

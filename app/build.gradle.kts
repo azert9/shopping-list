@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "fr.jloc.shoppinglist"
     compileSdk {
-        version = release(37)
+        version = release(37) { minorApiLevel = 2 }
     }
     defaultConfig {
         applicationId = "fr.jloc.shoppinglist"
@@ -42,6 +42,9 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+    }
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
     }
     buildFeatures {
         compose = true
